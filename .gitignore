@@ -1,0 +1,43 @@
+# =========================
+# Python / ML
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+
+# =========================
+# Training Outputs
+# =========================
+runs/
+working/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Datasets / Generated Files
+# =========================
+severity_cls/
+*.zip
+
+# =========================
+# Images (generated / test)
+# =========================
+image.png
+image2.png
+image3.png
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
